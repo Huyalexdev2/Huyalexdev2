@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Automation engineer<br>staff and developer of DR4GONS and SKsmp<br><br>main language: x86, C++/C, Java, Typescript, Luau
+I'm a System engineer<br>staff and developer of DR4GONS<br><br>main language: x86, C++/C, Java, Typescript, Luau
 
 
 ## 🌐 Socials:
